@@ -1,0 +1,2 @@
+1 - Verifique se a pasta arqs_para_merge contem todos os arquivos necessarios.
+2 - Verificar se a pasta merge esta vazia, é nela que o arquivo final será salvo. 
